@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "fuente": "Prescripción Dietética - Unidad de Salud USAC",
+    "fecha_plan_base": "2020-02-10",
+    "calorias_plan_original": 2410
+  },
+  "distribucion_original": {
+    "porciones_totales": {
+      "1": 2,
+      "2": 0,
+      "3": 7,
+      "4": 3,
+      "5": 10,
+      "6": 8,
+      "7": 7,
+      "8": 7
+    },
+    "tiempos_comida": {
+      "desayuno": { "1": 1, "2": 0, "3": 1, "4": 0, "5": 3, "6": 2, "7": 2, "8": 2 },
+      "refaccion_am": { "1": 0, "2": 0, "3": 0, "4": 1, "5": 0, "6": 0, "7": 1, "8": 1 },
+      "almuerzo": { "1": 0, "2": 0, "3": 4, "4": 1, "5": 4, "6": 4, "7": 2, "8": 2 },
+      "refaccion_pm": { "1": 0, "2": 0, "3": 0, "4": 1, "5": 0, "6": 0, "7": 1, "8": 1 },
+      "cena": { "1": 1, "2": 0, "3": 2, "4": 0, "5": 3, "6": 2, "7": 1, "8": 1 }
+    }
+  },
+  "grupos": [
+    {
+      "id": 1,
+      "nombre": "Lácteos bajos en grasa",
+      "kcal_porcion": 100,
+      "alimentos": [
+        { "nombre": "Incaparina o bienestarina", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Leche o yogurt descremado", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena", "refaccion"] },
+        { "nombre": "Leche de vaca descremada en polvo", "cantidad": 3, "unidad": "cda/taza", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Leche de soya", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena"] }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Lácteos enteros",
+      "kcal_porcion": 150,
+      "alimentos": [
+        { "nombre": "Yogurt natural, leche íntegra", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena", "refaccion"] },
+        { "nombre": "Leche de vaca, fluida íntegra", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Leche de vaca, íntegra en polvo", "cantidad": 3, "unidad": "cda/taza", "tiempos": ["desayuno", "cena"] }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Vegetales",
+      "kcal_porcion": 35,
+      "alimentos": [
+        { "nombre": "Brócoli, zanahoria, remolacha", "cantidad": 0.5, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Güicoyitos tiernos, güicoy sazón, ejotes", "cantidad": 0.5, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Perulero, güisquil, berenjena, tomate, arvejas", "cantidad": 0.5, "unidad": "taza", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Pepino, coliflor, pacaya, cebolla, etc.", "cantidad": 0.5, "unidad": "taza", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Hojas, hierbas, lechuga", "cantidad": 1, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Aceituna negra", "cantidad": 13, "unidad": "und", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Hongos crudos", "cantidad": 2, "unidad": "tazas", "tiempos": ["desayuno", "almuerzo", "cena"] }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Frutas",
+      "kcal_porcion": 80,
+      "alimentos": [
+        { "nombre": "Banano, guayaba madura, naranja, pera, kiwi, marañón, melocotón, nectarina, manzana", "cantidad": 1, "unidad": "und", "tiempos": ["refaccion", "almuerzo", "desayuno"] },
+        { "nombre": "Melón, papaya, piña, sandía", "cantidad": 2, "unidad": "rodajas", "tiempos": ["refaccion", "almuerzo", "desayuno"] },
+        { "nombre": "Toronja rosada", "cantidad": 0.5, "unidad": "und", "tiempos": ["refaccion", "desayuno"] },
+        { "nombre": "Ciruela pasa, durazno, higo, mandarina mediana, mango verde pequeño", "cantidad": 2, "unidad": "und", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Fresa, uvas, nísperos", "cantidad": 15, "unidad": "und", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Uva pasa", "cantidad": 2, "unidad": "cda", "tiempos": ["refaccion", "desayuno"] },
+        { "nombre": "Moras, nances", "cantidad": 0.5, "unidad": "taza", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Zapote", "cantidad": 0.25, "unidad": "und", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Jocotes", "cantidad": 6, "unidad": "und", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Mango maduro", "cantidad": 0.5, "unidad": "taza", "tiempos": ["refaccion", "almuerzo"] },
+        { "nombre": "Jugo de cualquier fruta", "cantidad": 1, "unidad": "vaso", "tiempos": ["desayuno", "almuerzo"] }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Cereales",
+      "kcal_porcion": 75,
+      "alimentos": [
+        { "nombre": "Pan francés, tortilla de maíz o harina", "cantidad": 1, "unidad": "und", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Pan blanco en rodaja e integral", "cantidad": 1, "unidad": "rodaja", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Pan de hamburguesa o hot dog", "cantidad": 0.5, "unidad": "und", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Panqueques o wafles", "cantidad": 1, "unidad": "und", "tiempos": ["desayuno"] },
+        { "nombre": "Plátano, elote", "cantidad": 0.33, "unidad": "und", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Papas, ichintal, camote, yuca, malanga", "cantidad": 0.5, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Arroz, fideos", "cantidad": 0.5, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Frijol, lentejas, garbanzo", "cantidad": 0.5, "unidad": "taza", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Frijol de soya", "cantidad": 0.125, "unidad": "taza", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Tamalito de maíz simple", "cantidad": 0.5, "unidad": "und", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Barra de granola Special K", "cantidad": 1, "unidad": "barra", "tiempos": ["refaccion", "desayuno"] },
+        { "nombre": "Cereal de desayuno sin azúcar", "cantidad": 0.5, "unidad": "taza", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Granola", "cantidad": 0.25, "unidad": "taza", "tiempos": ["desayuno", "refaccion"] },
+        { "nombre": "Atoles (preparados con agua)", "cantidad": 1, "unidad": "taza", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Galletas soda, integrales", "cantidad": 3.5, "unidad": "paq", "tiempos": ["desayuno", "refaccion", "cena"] },
+        { "nombre": "Avena en hojuela", "cantidad": 3, "unidad": "cda/taza", "tiempos": ["desayuno", "cena"] }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Carnes",
+      "kcal_porcion": 65,
+      "alimentos": [
+        { "nombre": "Carne de res, pollo, pavo, cerdo, gallina", "cantidad": 1, "unidad": "onz", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Pescado, mariscos, atún o sardina", "cantidad": 1, "unidad": "onz", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Queso fresco, duro o capas", "cantidad": 1, "unidad": "onz", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Queso kraft o mozzarella bajo en grasa", "cantidad": 1, "unidad": "rodaja", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Jamón bajo en grasa", "cantidad": 1, "unidad": "rodaja", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Huevo, salchicha pequeña", "cantidad": 1, "unidad": "und", "tiempos": ["desayuno", "cena"] },
+        { "nombre": "Queso cottage, ricotta o requesón", "cantidad": 3, "unidad": "cdas", "tiempos": ["desayuno", "cena"] }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Grasa",
+      "kcal_porcion": 45,
+      "alimentos": [
+        { "nombre": "Aceite vegetal, margarina, crema, mayonesa, queso crema, mantequilla", "cantidad": 1, "unidad": "cdta", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Aderezos de ensalada", "cantidad": 1, "unidad": "cda", "tiempos": ["almuerzo", "cena"] },
+        { "nombre": "Aguacate", "cantidad": 0.25, "unidad": "und", "tiempos": ["desayuno", "almuerzo", "cena"] },
+        { "nombre": "Aceitunas verdes", "cantidad": 15, "unidad": "und", "tiempos": ["almuerzo", "cena", "refaccion"] },
+        { "nombre": "Manías y semillas sin sal", "cantidad": 1, "unidad": "onz", "tiempos": ["refaccion", "desayuno"] }
+      ]
+    },
+    {
+      "id": 8,
+      "nombre": "Azúcares",
+      "kcal_porcion": 20,
+      "alimentos": [
+        { "nombre": "Azúcar blanca o morena, rapadura o panela", "cantidad": 1, "unidad": "cdta", "tiempos": ["desayuno", "refaccion", "almuerzo", "cena"] },
+        { "nombre": "Miel de abejas o maple, jalea, mermelada", "cantidad": 1, "unidad": "cdta", "tiempos": ["desayuno", "refaccion", "cena"] },
+        { "nombre": "Gelatina todo sabor", "cantidad": 2, "unidad": "cda", "tiempos": ["refaccion", "almuerzo", "cena"] }
+      ]
+    }
+  ],
+  "condimentos_y_bebidas_libres": [
+    "Ajo cabeza y ajo molido", "Chile pasa", "Mostaza comercial",
+    "Chile pimiento dulce rojo y verde", "Nuez moscada molida", "Albahaca",
+    "Orégano", "Anís", "Chipilín", "Perejil, apazote, cilantro/culantro",
+    "Pimienta blanca y negra", "Azafrán", "Clavo de olor",
+    "Brotes de alfalfa y soya", "Comino", "Puerro", "Curry en polvo",
+    "Romero", "Canela molida", "Eneldo", "Ruibarbo", "Cereza",
+    "Salsa de tomate cátsup", "Cebolla", "Guinda", "Sal de mesa",
+    "Chile chiltepe", "Hierbabuena", "Chile cobanero seco",
+    "Laurel, hojas secas", "Chile guaque", "Loroco",
+    "Salsa soya e inglesa", "Tomillo", "Chile jalapeño fresco",
+    "Miltomate", "Vinagre", "Rosa Jamaica",
+    "Café preparado, de cereales o soluble", "Tamarindo", "Tiste en polvo"
+  ]
+}

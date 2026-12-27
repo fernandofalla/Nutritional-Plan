@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Nutricional</title>
+  <style>
+    :root { --bg: #f4f6f8; --card: #ffffff; --primary: #2563eb; --text: #1e293b; --muted: #64748b; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); margin: 0; padding: 16px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    .panel { background: var(--card); padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 20px; }
+    .grid-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; color: var(--muted); }
+    input, select, button { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 1rem; }
+    button { background: var(--primary); color: white; border: none; font-weight: 600; cursor: pointer; margin-top: 12px; }
+    button:hover { opacity: 0.9; }
+    .resumen { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-weight: 700; font-size: 1.1rem; }
+    .comida-card { background: var(--card); padding: 16px; border-radius: 12px; margin-bottom: 12px; border-left: 4px solid var(--primary); box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+    .comida-titulo { margin: 0 0 10px 0; font-size: 1.05rem; text-transform: uppercase; color: var(--primary); }
+    .item-lista { list-style: none; padding: 0; margin: 0; }
+    .item-lista li { padding: 8px 0; border-bottom: 1px solid #f1f5f9; display: flex; justify-content: space-between; gap: 10px; font-size: 0.95rem; }
+    .item-lista li:last-child { border-bottom: none; }
+    .medida { font-weight: 600; white-space: nowrap; color: #0f172a; }
+    .grupo-tag { font-size: 0.75rem; color: var(--muted); display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <h2 style="margin-top:0">Generador de Menú Diario</h2>
+      <form id="formPlan">
+        <div class="grid-form">
+          <div>
+            <label for="pesoLb">Peso (libras)</label>
+            <input type="number" id="pesoLb" value="280" required>
+          </div>
+          <div>
+            <label for="alturaCm">Altura (cm)</label>
+            <input type="number" id="alturaCm" value="175" required>
+          </div>
+          <div>
+            <label for="plan">Objetivo</label>
+            <select id="plan">
+              <option value="deficit">Déficit calórico</option>
+              <option value="original">Plan Original (2,410 kcal)</option>
+              <option value="mantenimiento">Mantenimiento</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit">Generar Menú del Día</button>
+      </form>
+    </div>
+
+    <div id="resultado" style="display:none;">
+      <div class="resumen">
+        <span>Menú Sugerido</span>
+        <span id="kcalBadge"></span>
+      </div>
+      <div id="contenedorComidas"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
